@@ -5,7 +5,7 @@ I’m an Applied Data Sciences student at Penn State. I use SQL, Python, Excel a
 ## Projects
 
 - [Bank customer churn](https://github.com/aditikumar2157/bank-churn-analysis) — I used SQLite to compare churn across 10,000 customer records and see whether the gap between countries held up within age groups.
-- [Support ticket analysis](https://github.com/aditikumar2157/support-operations-analytics) — I looked at ticket volume, resolution times, logged hours and customer satisfaction in a BI exercise. The repo includes that case study and a separate Python demo with fictional data.
+- [Support ticket analysis](https://github.com/aditikumar2157/support-operations-analytics) — I looked at ticket volume, resolution times, logged hours and customer satisfaction in a BI exercise. The repo includes that case study and a runnable Python notebook with an example dataset.
 
 ## WebMD internship
 
