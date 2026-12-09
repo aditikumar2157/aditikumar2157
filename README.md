@@ -1,16 +1,12 @@
 # Aditi Kumar
 
-I study Applied Data Sciences at Penn State and use SQL, Python, Excel and Tableau to analyze customer behavior and operational performance.
+I’m an Applied Data Sciences student at Penn State. I use SQL, Python, Excel and Tableau for customer and operations analysis.
 
-## Analytics projects
+## Projects
 
-| Project | What it covers | Tools |
-| --- | --- | --- |
-| [Retail bank customer churn](https://github.com/aditikumar2157/bank-churn-analysis) | Segmented 10,000 banking records by geography, age, balance and product count to identify retention questions. | SQL, SQLite, Python |
-| [Support operations analytics](https://github.com/aditikumar2157/support-operations-analytics) | Built and validated a ticket-level analysis of volume, resolution time, backlog and satisfaction using synthetic data. | Python, pandas |
+- [Bank customer churn](https://github.com/aditikumar2157/bank-churn-analysis) — I used SQLite to compare churn across 10,000 customer records and see whether the gap between countries held up within age groups.
+- [Support ticket analysis](https://github.com/aditikumar2157/support-operations-analytics) — I looked at ticket volume, resolution times, logged hours and customer satisfaction in a BI exercise. The repo includes that case study and a separate Python demo with fictional data.
 
-## WebMD experience
+## WebMD internship
 
-As a Consumer Analytics Intern, I used Excel and Adobe Analytics to analyze audience behavior and weekly newsletter performance. I combined engagement data, audience research and stakeholder input to develop a consumer persona for the Multiple Sclerosis newsletter and presented recommendations for content personalization. I also checked reports and AI-generated insights for accuracy.
-
-The WebMD summary describes my internship work. The public projects use a separate banking case-study workbook and a fictional support desk.
+As a Consumer Analytics Intern, I used Excel and Adobe Analytics to review newsletter performance and audience engagement. I also helped develop an audience persona for the Multiple Sclerosis newsletter and shared content recommendations with the marketing team.
