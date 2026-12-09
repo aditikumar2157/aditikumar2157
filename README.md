@@ -1,16 +1,16 @@
-## Hi there 👋
+# Aditi Kumar
 
-<!--
-**aditikumar2157/aditikumar2157** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Applied Data Sciences at Penn State and use SQL, Python, Excel and Tableau to analyze customer behavior and operational performance.
 
-Here are some ideas to get you started:
+## Analytics projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it covers | Tools |
+| --- | --- | --- |
+| [Retail bank customer churn](https://github.com/aditikumar2157/bank-churn-analysis) | Segmented 10,000 banking records by geography, age, balance and product count to identify retention questions. | SQL, SQLite, Python |
+| [Support operations analytics](https://github.com/aditikumar2157/support-operations-analytics) | Built and validated a ticket-level analysis of volume, resolution time, backlog and satisfaction using synthetic data. | Python, pandas |
+
+## WebMD experience
+
+As a Consumer Analytics Intern, I used Excel and Adobe Analytics to analyze audience behavior and weekly newsletter performance. I combined engagement data, audience research and stakeholder input to develop a consumer persona for the Multiple Sclerosis newsletter and presented recommendations for content personalization. I also checked reports and AI-generated insights for accuracy.
+
+The WebMD summary describes my internship work. The public projects use a separate banking case-study workbook and a fictional support desk.
